@@ -1,0 +1,14 @@
+{
+    "generated_at": "2026-11-23T21:26:14",
+    "input_files": {
+        "Noise Robustness": "noise_robustness_summary.csv",
+        "Load Variation": "load_variation_summary.csv",
+        "Agent Communication Failure": "agent_communication_summary.csv",
+        "Conflicting Evidence": "conflicting_evidence_summary.csv",
+        "Small PWM Deviation": "small_pwm_deviation_summary.csv",
+        "Bias-Corrected Small PWM Deviation": "small_pwm_deviation_bias_corrected_summary.csv"
+    },
+    "output_directory": "C:\\Users\\PC\\Desktop\\IIoT_Security_Simulation\\results\\final_report",
+    "loaded_test_categories": 6,
+    "combined_records": 8
+}

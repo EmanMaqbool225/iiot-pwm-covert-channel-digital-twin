@@ -1,0 +1,5 @@
+﻿test,scenario,total_intervals,false_alarms,primary_metric,primary_value,source
+Load Variation,1.0,800,0,False Alarm Rate (%),0.0,load_variation_summary.csv
+Load Variation,1.25,800,0,False Alarm Rate (%),0.0,load_variation_summary.csv
+Load Variation,1.5,800,0,False Alarm Rate (%),0.0,load_variation_summary.csv
+Load Variation,2.0,800,0,False Alarm Rate (%),0.0,load_variation_summary.csv

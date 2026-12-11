@@ -1,0 +1,7 @@
+﻿test,scenario,total_intervals,full_evidence,partial_evidence,unavailable_evidence,normal_decisions,enhanced_monitoring,communication_alerts,corroborated_anomalies,source
+Agent Communication Failure,FULL_COMMUNICATION,8,8,0,0,0,0,0,8,agent_communication_summary.csv
+Agent Communication Failure,PWM_AGENT_DISCONNECTED,8,0,8,0,0,8,8,0,agent_communication_summary.csv
+Agent Communication Failure,PHYSICAL_AGENT_DISCONNECTED,8,0,8,0,0,8,8,0,agent_communication_summary.csv
+Agent Communication Failure,BOTH_AGENTS_DISCONNECTED,8,0,0,8,0,0,8,0,agent_communication_summary.csv
+Agent Communication Failure,INTERMITTENT_PWM_LOSS,8,6,2,0,0,2,2,6,agent_communication_summary.csv
+Agent Communication Failure,INTERMITTENT_PHYSICAL_LOSS,8,6,2,0,0,2,2,6,agent_communication_summary.csv

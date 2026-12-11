@@ -1,0 +1,18 @@
+﻿Metric,Value,Unit
+Attack intervals,8,intervals
+Normal intervals,8,intervals
+True Positives,8,intervals
+False Negatives,0,intervals
+False Positives,0,intervals
+True Negatives,8,intervals
+Accuracy,100.0,%
+Detection Rate,100.0,%
+False Positive Rate,0.0,%
+Precision,100.0,%
+F1 Score,100.0,%
+Attack Mitigation Requests,8,requests
+Normal Mitigation Requests,0,requests
+Attack PWM Suspicious,8,intervals
+Normal PWM Normal,8,intervals
+Attack Physical Suspicious,8,intervals
+Normal Physical Normal,8,intervals

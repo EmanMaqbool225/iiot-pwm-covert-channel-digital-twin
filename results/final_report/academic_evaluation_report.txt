@@ -1,0 +1,75 @@
+INDUSTRIAL IoT SECURITY SIMULATION
+RESILIENCE AND ROBUSTNESS EVALUATION
+===========================================================================
+Report generated: 2026-11-23T21:26:14
+
+1. EXPERIMENTAL SCOPE
+This report summarizes six simulation-based resilience experiments for a multi-agent Industrial IoT security architecture.
+
+2. NOISE ROBUSTNESS
+The noise robustness experiment evaluates false alarms under different simulated Gaussian noise levels.
+
+Scenario: 0.002 | False alarm rate: 0.0%
+Scenario: 0.005 | False alarm rate: 0.0%
+Scenario: 0.01 | False alarm rate: 1.25%
+Scenario: 0.015 | False alarm rate: 6.75%
+
+3. MOTOR LOAD VARIATION
+The load variation experiment scales the amplitude of the simulated baseline vibration.
+
+Scenario: 1.0 | False alarm rate: 0.0%
+Scenario: 1.25 | False alarm rate: 0.0%
+Scenario: 1.5 | False alarm rate: 0.0%
+Scenario: 2.0 | False alarm rate: 0.0%
+
+4. AGENT COMMUNICATION FAILURE
+This experiment simulates missing agent evidence. It does not represent packet loss over a real network.
+
+Scenario: FULL_COMMUNICATION | Full: 8 | Partial: 0 | Unavailable: 0
+Scenario: PWM_AGENT_DISCONNECTED | Full: 0 | Partial: 8 | Unavailable: 0
+Scenario: PHYSICAL_AGENT_DISCONNECTED | Full: 0 | Partial: 8 | Unavailable: 0
+Scenario: BOTH_AGENTS_DISCONNECTED | Full: 0 | Partial: 0 | Unavailable: 8
+Scenario: INTERMITTENT_PWM_LOSS | Full: 6 | Partial: 2 | Unavailable: 0
+Scenario: INTERMITTENT_PHYSICAL_LOSS | Full: 6 | Partial: 2 | Unavailable: 0
+
+5. CONFLICTING AGENT EVIDENCE
+This experiment evaluates the correlation logic using synthetically constructed evidence combinations.
+
+Scenario: BOTH_NORMAL | Normal: 8 | Partial: 0 | Corroborated: 0
+Scenario: PWM_ONLY_SUSPICIOUS | Normal: 0 | Partial: 8 | Corroborated: 0
+Scenario: PHYSICAL_ONLY_SUSPICIOUS | Normal: 0 | Partial: 8 | Corroborated: 0
+Scenario: BOTH_SUSPICIOUS_SAME_POSITIVE | Normal: 0 | Partial: 0 | Corroborated: 8
+Scenario: BOTH_SUSPICIOUS_SAME_NEGATIVE | Normal: 0 | Partial: 0 | Corroborated: 8
+Scenario: BOTH_SUSPICIOUS_OPPOSITE | Normal: 0 | Partial: 8 | Corroborated: 0
+
+6. SMALL PWM DEVIATION
+The original and bias-corrected experiments are compared to assess the effect of baseline-window bias.
+
+Original | DEVIATION_0.0_PERCENT | Physical detection: 0.0% | Overall detection: 0.0%
+Original | DEVIATION_0.2_PERCENT | Physical detection: 0.0% | Overall detection: 0.0%
+Original | DEVIATION_0.4_PERCENT | Physical detection: 0.0% | Overall detection: 0.0%
+Original | DEVIATION_0.6_PERCENT | Physical detection: 0.0% | Overall detection: 0.0%
+Original | DEVIATION_0.8_PERCENT | Physical detection: 12.625% | Overall detection: 12.625%
+Original | DEVIATION_1.0_PERCENT | Physical detection: 49.75% | Overall detection: 100.0%
+Original | DEVIATION_1.2_PERCENT | Physical detection: 85.375% | Overall detection: 100.0%
+Bias-corrected | DEVIATION_0.0_PERCENT | Physical detection: 0.0% | Overall detection: 0.0%
+Bias-corrected | DEVIATION_0.2_PERCENT | Physical detection: 0.0% | Overall detection: 0.0%
+Bias-corrected | DEVIATION_0.4_PERCENT | Physical detection: 0.0% | Overall detection: 0.0%
+Bias-corrected | DEVIATION_0.6_PERCENT | Physical detection: 0.0% | Overall detection: 0.0%
+Bias-corrected | DEVIATION_0.8_PERCENT | Physical detection: 0.75% | Overall detection: 0.75%
+Bias-corrected | DEVIATION_1.0_PERCENT | Physical detection: 49.875% | Overall detection: 100.0%
+Bias-corrected | DEVIATION_1.2_PERCENT | Physical detection: 99.875% | Overall detection: 100.0%
+
+7. METHODOLOGICAL LIMITATIONS
+- All reported experiments are simulation-based.
+- Gaussian noise is generated synthetically, not measured from hardware.
+- Load variation is represented by baseline vibration amplitude scaling.
+- Communication failure is simulated through evidence suppression, not real network packet loss.
+- Conflicting evidence is synthetically constructed.
+- Bias correction uses the known simulated baseline model and does not establish real sensor calibration.
+- The experiments do not demonstrate a trained AI model or a deployed decentralized communication protocol.
+- Repeated intervals within the same trial are not necessarily statistically independent.
+- These results must not be interpreted as proof of real-world security or guaranteed detection performance.
+
+8. CONCLUSION
+The experiments provide an initial simulation-based assessment of detection behavior under noise, amplitude variation, missing evidence, conflicting evidence, and small PWM deviations. Further validation using calibrated physical sensors, realistic motor operating conditions, and actual distributed communication is required.

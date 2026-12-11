@@ -1,0 +1,9 @@
+interval,mean_duty_cycle,duty_deviation,duty_std_deviation,sample_count,status
+0,50.0,0.0,0.0,2000,NORMAL
+1,50.0,0.0,0.0,2000,NORMAL
+2,50.0,0.0,0.0,2001,NORMAL
+3,50.0,0.0,0.0,1999,NORMAL
+4,50.0,0.0,0.0,2000,NORMAL
+5,50.0,0.0,0.0,2001,NORMAL
+6,50.0,0.0,0.0,2000,NORMAL
+7,50.0,0.0,0.0,1999,NORMAL

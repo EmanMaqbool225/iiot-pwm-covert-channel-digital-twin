@@ -1,0 +1,7 @@
+﻿test,scenario,total_intervals,normal,partial,corroborated,source
+Conflicting Evidence,BOTH_NORMAL,8,8,0,0,conflicting_evidence_summary.csv
+Conflicting Evidence,PWM_ONLY_SUSPICIOUS,8,0,8,0,conflicting_evidence_summary.csv
+Conflicting Evidence,PHYSICAL_ONLY_SUSPICIOUS,8,0,8,0,conflicting_evidence_summary.csv
+Conflicting Evidence,BOTH_SUSPICIOUS_SAME_POSITIVE,8,0,0,8,conflicting_evidence_summary.csv
+Conflicting Evidence,BOTH_SUSPICIOUS_SAME_NEGATIVE,8,0,0,8,conflicting_evidence_summary.csv
+Conflicting Evidence,BOTH_SUSPICIOUS_OPPOSITE,8,0,8,0,conflicting_evidence_summary.csv

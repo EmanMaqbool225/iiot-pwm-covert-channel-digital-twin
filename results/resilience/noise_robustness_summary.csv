@@ -1,0 +1,5 @@
+noise_level_g,trials,total_intervals,false_alarms,normal_intervals,false_alarm_rate_percent,correct_normal_rate_percent
+0.002,100,800,0,800,0.0,100.0
+0.005,100,800,0,800,0.0,100.0
+0.01,100,800,10,790,1.25,98.75
+0.015,100,800,54,746,6.75,93.25

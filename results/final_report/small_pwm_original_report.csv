@@ -1,0 +1,8 @@
+﻿test,version,scenario,total_intervals,physical_detections,physical_detection_rate_percent,overall_detections,overall_detection_rate_percent,corroborated_detections,source
+Small PWM Deviation,Original,DEVIATION_0.0_PERCENT,800,0,0.0,0,0.0,0,small_pwm_deviation_summary.csv
+Small PWM Deviation,Original,DEVIATION_0.2_PERCENT,800,0,0.0,0,0.0,0,small_pwm_deviation_summary.csv
+Small PWM Deviation,Original,DEVIATION_0.4_PERCENT,800,0,0.0,0,0.0,0,small_pwm_deviation_summary.csv
+Small PWM Deviation,Original,DEVIATION_0.6_PERCENT,800,0,0.0,0,0.0,0,small_pwm_deviation_summary.csv
+Small PWM Deviation,Original,DEVIATION_0.8_PERCENT,800,101,12.625,101,12.625,0,small_pwm_deviation_summary.csv
+Small PWM Deviation,Original,DEVIATION_1.0_PERCENT,800,398,49.75,800,100.0,398,small_pwm_deviation_summary.csv
+Small PWM Deviation,Original,DEVIATION_1.2_PERCENT,800,683,85.375,800,100.0,683,small_pwm_deviation_summary.csv

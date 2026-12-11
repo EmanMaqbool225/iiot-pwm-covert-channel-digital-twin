@@ -1,0 +1,9 @@
+interval,pwm_deviation,vibration_mean,pwm_direction,vibration_direction,pwm_status,vibration_status,correlation_decision,explanation
+0,0.0,0.000232,ZERO,POSITIVE,NORMAL,NORMAL,NORMAL,Both evidence sources appear normal
+1,0.0,0.000878,ZERO,POSITIVE,NORMAL,NORMAL,NORMAL,Both evidence sources appear normal
+2,0.0,-0.000129,ZERO,NEGATIVE,NORMAL,NORMAL,NORMAL,Both evidence sources appear normal
+3,0.0,-0.000197,ZERO,NEGATIVE,NORMAL,NORMAL,NORMAL,Both evidence sources appear normal
+4,0.0,-0.000618,ZERO,NEGATIVE,NORMAL,NORMAL,NORMAL,Both evidence sources appear normal
+5,0.0,0.000542,ZERO,POSITIVE,NORMAL,NORMAL,NORMAL,Both evidence sources appear normal
+6,0.0,0.000263,ZERO,POSITIVE,NORMAL,NORMAL,NORMAL,Both evidence sources appear normal
+7,0.0,-0.000127,ZERO,NEGATIVE,NORMAL,NORMAL,NORMAL,Both evidence sources appear normal

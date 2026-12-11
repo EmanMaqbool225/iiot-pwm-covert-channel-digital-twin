@@ -1,0 +1,7 @@
+scenario,total_intervals,full_evidence_intervals,partial_evidence_intervals,unavailable_evidence_intervals,normal_decisions,enhanced_monitoring,communication_alerts,corroborated_anomalies
+FULL_COMMUNICATION,8,8,0,0,0,0,0,8
+PWM_AGENT_DISCONNECTED,8,0,8,0,0,8,8,0
+PHYSICAL_AGENT_DISCONNECTED,8,0,8,0,0,8,8,0
+BOTH_AGENTS_DISCONNECTED,8,0,0,8,0,0,8,0
+INTERMITTENT_PWM_LOSS,8,6,2,0,0,2,2,6
+INTERMITTENT_PHYSICAL_LOSS,8,6,2,0,0,2,2,6
